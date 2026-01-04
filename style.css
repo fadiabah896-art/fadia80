@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- HEADER ---------- */
+.main{
+    min-height: 300px;
+    width: 100%;
+    background-image: url(5image\ for\ site.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.logo{
+    color: rgb(255, 255, 255);
+    font-family: 'Trebuchet MS', sans-serif;
+    padding-top: 20px;
+    padding-left: 20px;
+    font-weight: 900;
+    font-size: 80px;
+}
+
+/* ---------- PROJECTS ---------- */
+.main2{
+    width: 100%;
+    background-color: rgb(36, 11, 88);
+    position: relative;
+   margin-top: -60px;
+}
+
+/* Images projets */
+.main2 img{
+    display: block;
+    width: 200px;
+    margin: 60px auto 10px auto;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.main2 img:hover{
+    width: 250px;
+}
+
+/* Titres projets */
+.main2 h3{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main2 a{
+    text-decoration: none;
+    color: white;
+    font-family: Verdana, sans-serif;
+    transition: all 0.3s ease;
+}
+
+.main2 a:hover{
+    color: rgb(255, 183, 0);
+    font-size: 30px;
+}
+
+/* ---------- FOOTER SPACE ---------- */
+.fin{
+    width: 100%;
+    min-height: 80px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px){
+    .logo{
+        font-size: 60px;
+        padding-left: 10px;
+    }
+
+    .main2 img{
+        width: 180px;
+    }
+
+    .main2 a:hover{
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 480px){
+    .logo{
+        font-size: 40px;
+    }
+
+    .main2 img{
+        width: 150px;
+    }
+
+    .main2 a:hover{
+        font-size: 22px;
+    }
+}
